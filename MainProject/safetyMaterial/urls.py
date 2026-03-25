@@ -24,7 +24,6 @@ urlpatterns = [
 
     path('', TemplateView.as_view(template_name="index.html"), name='index'),  # root URL maps to home page
     path('accounts/', include('accounts.urls')),
-    path('accounts/', include('accounts.urls')),
 
     path('home/', include('home.urls')),
     path('products/', include('products.urls')),
