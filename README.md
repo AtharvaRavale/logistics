@@ -49,10 +49,12 @@ It also includes protected product management features for authenticated users a
 ## Screenshots
 
 ### Home Page
-![Home Page](screenshots/home.png)
+![Home Page](MainProject/screenshots/home.png)
 
 ### Products Page
-![Products Page](screenshots/products.png)
+![Products Page](MainProject/screenshots/products.png)
+
+
 
 ---
 
